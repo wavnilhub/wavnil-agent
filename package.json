@@ -12,7 +12,7 @@
     "build": "tsup",
     "start": "node ./dist/index.js",
     "prepublishOnly": "pnpm run build",
-    "publish": "tsup && pnpm publish --access public --no-git-checks"
+    "release": "tsup && pnpm publish --access public --no-git-checks"
   },
   "files": [
     "dist",
